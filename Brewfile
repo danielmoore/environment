@@ -23,6 +23,6 @@ end
 cask "mimestream"
 cask "fantastical"
 cask "istat-menus"
-cask "bartender"
 cask "spotify"
 cask "obsidian"
+cask "notunes"
